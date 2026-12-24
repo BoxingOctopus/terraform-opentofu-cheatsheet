@@ -1,0 +1,29 @@
+  # terraform_data.airlock must be replaced
+-/+ resource "terraform_data" "airlock" {
+      ~ id               = "1c9e4a70-5b1d-4f3e-8a26-d07f1b6c2e95" -> (known after apply)
+      ~ triggers_replace = "v1" -> "v2"
+    }
+
+  # terraform_data.dome will be updated in-place
+  ~ resource "terraform_data" "dome" {
+        id     = "2c9e4a70-5b1d-4f3e-8a26-d07f1b6c2e95"
+      ~ input  = "glass" -> "steel"
+      ~ output = "glass" -> (known after apply)
+    }
+
+  # terraform_data.greenhouse will be created
+  + resource "terraform_data" "greenhouse" {
+      + id     = (known after apply)
+      + input  = "tomatoes"
+      + output = (known after apply)
+    }
+
+  # terraform_data.tent will be destroyed
+  # (because terraform_data.tent is not in configuration)
+  - resource "terraform_data" "tent" {
+      - id     = "3c9e4a70-5b1d-4f3e-8a26-d07f1b6c2e95" -> null
+      - input  = "canvas" -> null
+      - output = "canvas" -> null
+    }
+
+Plan: 2 to add, 1 to change, 2 to destroy.

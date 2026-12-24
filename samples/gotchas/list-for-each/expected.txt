@@ -1,0 +1,8 @@
+Error: Invalid for_each argument
+
+  on main.tf line 4, in resource "terraform_data" "crew":
+   4:   for_each = ["ada", "lin"]
+
+The given "for_each" argument value is unsuitable: the "for_each" argument
+must be a map, or set of strings, and you have provided a value of type
+tuple.

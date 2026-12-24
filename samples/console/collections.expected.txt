@@ -1,0 +1,46 @@
+length(local.crew)
+3
+contains(local.crew, "ada")
+true
+concat(["a"], ["b", "c"])
+["a", "b", "c"]
+merge(local.tags, { env = "dev" })
+{ "env" = "dev", "team" = "geology" }
+lookup(local.tags, "owner", "nobody")
+"nobody"
+keys(local.tags)
+["env", "team"]
+values(local.tags)
+["prod", "geology"]
+flatten([["a"], ["b", ["c"]]])
+["a", "b", "c"]
+distinct(["a", "b", "a"])
+tolist(["a", "b"])
+compact(["a", "", null, "b"])
+tolist(["a", "b"])
+slice(local.crew, 0, 2)
+["ada", "lin"]
+element(local.crew, 4)
+"lin"
+zipmap(["a", "b"], [1, 2])
+{ "a" = 1, "b" = 2 }
+setproduct(["a", "b"], [1, 2])
+tolist([["a", 1], ["a", 2], ["b", 1], ["b", 2]])
+setsubtract(["a", "b"], ["b"])
+toset(["a"])
+chunklist([1, 2, 3], 2)
+tolist([tolist([1, 2]), tolist([3])])
+sort(["b", "a"])
+tolist(["a", "b"])
+reverse([1, 2, 3])
+[3, 2, 1]
+range(3)
+tolist([0, 1, 2])
+one([])
+null
+coalesce(null, "", "b")
+"b"
+alltrue([true, false])
+false
+sum([1, 2, 3])
+6

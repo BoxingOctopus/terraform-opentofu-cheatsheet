@@ -1,0 +1,11 @@
+Error: Resource instance cannot be destroyed
+
+  on main.tf line 3:
+   3: resource "terraform_data" "db" {
+
+Resource instance terraform_data.db has prevent_destroy set, but the plan
+calls for it to be destroyed.
+
+To proceed, either disable prevent_destroy for this resource or exclude
+instances of this resource from this round using:
+    -exclude="terraform_data.db"

@@ -1,0 +1,12 @@
+basename("/srv/mars.txt")
+"mars.txt"
+dirname("/srv/mars.txt")
+"/srv"
+fileexists("nope.txt")
+false
+formatdate("YYYY-MM-DD", "2026-12-24T09:00:00Z")
+"2026-12-24"
+timeadd("2026-12-24T09:00:00Z", "36h")
+"2026-12-25T21:00:00Z"
+timecmp("2026-01-01T00:00:00Z", "2027-01-01T00:00:00Z")
+-1

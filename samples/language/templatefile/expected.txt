@@ -1,0 +1,6 @@
+config = <<EOT
+listen 8080;
+server_name a.mars;
+server_name b.mars;
+
+EOT

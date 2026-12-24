@@ -1,0 +1,10 @@
+Error: Duplicate object key
+
+  on main.tf line 8, in locals:
+   8:   by_job = { for c in local.crew : c.job => c.name }
+    ├────────────────
+    │ c.job is "pilot"
+
+Two different items produced the key "pilot" in this 'for' expression. If
+duplicates are expected, use the ellipsis (...) after the value expression to
+enable grouping by key.

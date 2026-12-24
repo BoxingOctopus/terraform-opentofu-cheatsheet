@@ -1,0 +1,6 @@
+habitat = {
+  "crew" = 6
+  "greenery" = tobool(null)
+  "modules" = tolist([])
+  "name" = "Ares"
+}

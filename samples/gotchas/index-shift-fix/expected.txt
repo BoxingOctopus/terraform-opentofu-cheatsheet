@@ -1,0 +1,8 @@
+  # terraform_data.bunk["ada"] will be destroyed
+  # (because key ["ada"] is not in for_each map)
+  - resource "terraform_data" "bunk" {
+      - id               = "1c9e4a70-5b1d-4f3e-8a26-d07f1b6c2e95" -> null
+      - triggers_replace = "ada" -> null
+    }
+
+Plan: 0 to add, 0 to change, 1 to destroy.

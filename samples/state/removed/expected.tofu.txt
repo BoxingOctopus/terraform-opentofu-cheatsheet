@@ -1,0 +1,13 @@
+  # terraform_data.legacy will be removed from the Terraform state but will not be destroyed
+  . resource "terraform_data" "legacy" {
+    id = "1c9e4a70-5b1d-4f3e-8a26-d07f1b6c2e95"
+}
+
+Plan: 0 to add, 0 to change, 0 to destroy, 1 to forget.
+
+Warning: Resource will be removed from the state
+
+After this plan is applied, the resource terraform_data.legacy will not be
+managed anymore by Terraform.
+
+In case you want to manage the resource again, you will have to import it.

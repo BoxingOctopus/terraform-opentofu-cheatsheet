@@ -1,0 +1,21 @@
+  # terraform_data.chicken will be created
+  + resource "terraform_data" "chicken" {
+      + id = (known after apply)
+    }
+
+  # terraform_data.egg will be created
+  + resource "terraform_data" "egg" {
+      + id = (known after apply)
+    }
+
+  # terraform_data.farm will be created
+  + resource "terraform_data" "farm" {
+      + id     = (known after apply)
+      + input  = [
+          + (known after apply),
+          + (known after apply),
+        ]
+      + output = (known after apply)
+    }
+
+Plan: 3 to add, 0 to change, 0 to destroy.

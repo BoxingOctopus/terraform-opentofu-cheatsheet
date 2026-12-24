@@ -1,0 +1,6 @@
+roster = <<EOT
+Crew of 2:
+- Ada, pilot
+- Lin, botanist
+
+EOT

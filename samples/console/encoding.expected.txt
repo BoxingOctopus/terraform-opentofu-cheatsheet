@@ -1,0 +1,18 @@
+jsonencode({ a = [1, true, null] })
+"{\"a\":[1,true,null]}"
+jsondecode("{\"a\": 1}").a
+1
+yamldecode("a: [1, 2]").a
+[1, 2]
+base64encode("mars")
+"bWFycw=="
+base64decode("bWFycw==")
+"mars"
+urlencode("red planet")
+"red+planet"
+csvdecode("id,name\n1,ada")
+tolist([{ "id" = "1", "name" = "ada" }])
+md5("mars")
+"68834fdcdff2a84a2844bd794aa9bcdf"
+sha256("mars")
+"d158be41db87d7055fa9548fe9c0e3cb685983fedb4f2d648d7a25c046d72d9d"

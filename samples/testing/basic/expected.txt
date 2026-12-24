@@ -1,0 +1,8 @@
+tests/base.tftest.hcl... in progress
+  run "plans_the_name"... pass
+  run "creates_it"... pass
+  run "rejects_long_names"... pass
+tests/base.tftest.hcl... tearing down
+tests/base.tftest.hcl... pass
+
+Success! 3 passed, 0 failed.

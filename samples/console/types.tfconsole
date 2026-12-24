@@ -1,0 +1,11 @@
+type(["a", 1])
+type(tolist(["a", 1]))
+type({ a = 1 })
+tonumber("42")
+tostring(true)
+toset(["b", "a", "b"])
+tolist(["a", 1, true])
+convert(["1", "2"], list(number))
+local.crew[0]
+local.tags.team
+local.tags["env"]

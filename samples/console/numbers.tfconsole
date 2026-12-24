@@ -1,0 +1,7 @@
+max(3, 9, 4)
+min([3, 9, 4]...)
+ceil(4.1)
+floor(4.9)
+abs(-3)
+7 % 3
+parseint("ff", 16)

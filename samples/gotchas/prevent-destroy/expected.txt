@@ -1,0 +1,9 @@
+Error: Instance cannot be destroyed
+
+  on main.tf line 3:
+   3: resource "terraform_data" "db" {
+
+Resource terraform_data.db has lifecycle.prevent_destroy set, but the plan
+calls for this resource to be destroyed. To avoid this error and continue
+with the plan, either disable lifecycle.prevent_destroy or reduce the scope
+of the plan using the -target option.

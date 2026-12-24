@@ -1,0 +1,15 @@
+  # random_pet.rover will be created
+  + resource "random_pet" "rover" {
+      + id        = (known after apply)
+      + length    = 2
+      + separator = "-"
+    }
+
+  # terraform_data.wheel["main"] will be created
+  + resource "terraform_data" "wheel" {
+      + id     = (known after apply)
+      + input  = (known after apply)
+      + output = (known after apply)
+    }
+
+Plan: 2 to add, 0 to change, 0 to destroy.

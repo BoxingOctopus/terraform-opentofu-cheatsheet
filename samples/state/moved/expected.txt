@@ -1,0 +1,7 @@
+  # terraform_data.a has moved to terraform_data.dome
+    resource "terraform_data" "dome" {
+        id     = "1c9e4a70-5b1d-4f3e-8a26-d07f1b6c2e95"
+        # (2 unchanged attributes hidden)
+    }
+
+Plan: 0 to add, 0 to change, 0 to destroy.

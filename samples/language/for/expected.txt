@@ -1,0 +1,23 @@
+ages = {
+  "ada" = 41
+  "lin" = 35
+  "sam" = 29
+}
+by_job = {
+  "botanist" = [
+    "lin",
+  ]
+  "pilot" = [
+    "ada",
+    "sam",
+  ]
+}
+names = [
+  "ADA",
+  "LIN",
+  "SAM",
+]
+over_30 = [
+  "ada",
+  "lin",
+]

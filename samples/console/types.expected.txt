@@ -1,0 +1,22 @@
+type(["a", 1])
+tuple([string, number])
+type(tolist(["a", 1]))
+list(string)
+type({ a = 1 })
+object({ a: number })
+tonumber("42")
+42
+tostring(true)
+"true"
+toset(["b", "a", "b"])
+toset(["a", "b"])
+tolist(["a", 1, true])
+tolist(["a", "1", "true"])
+convert(["1", "2"], list(number))
+tolist([1, 2])
+local.crew[0]
+"ada"
+local.tags.team
+"geology"
+local.tags["env"]
+"prod"

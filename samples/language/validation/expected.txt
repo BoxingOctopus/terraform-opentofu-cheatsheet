@@ -1,0 +1,10 @@
+Error: Invalid value for variable
+
+  on main.tf line 3:
+   3: variable "env" {
+    ├────────────────
+    │ var.env is "porduction"
+
+env must be dev or production.
+
+This was checked by the validation rule at main.tf:7,3-13.

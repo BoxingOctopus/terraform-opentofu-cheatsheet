@@ -1,0 +1,10 @@
+No changes. Your infrastructure matches the configuration.
+
+Warning: Check block assertion failed
+
+  on main.tf line 9, in check "supplies":
+   9:     condition     = local.days_left > 14
+    ├────────────────
+    │ local.days_left is 9
+
+Only 9 days of potatoes left.

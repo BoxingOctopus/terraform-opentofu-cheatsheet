@@ -1,0 +1,5 @@
+subnets = {
+  "blue-ice" = "blue"
+  "red-dust" = "red"
+  "red-rock" = "red"
+}

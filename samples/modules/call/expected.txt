@@ -1,0 +1,4 @@
+labels = {
+  "gale" = "gale: 2 people"
+  "jezero" = "jezero: 6 people"
+}

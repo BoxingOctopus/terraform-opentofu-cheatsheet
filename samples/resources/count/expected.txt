@@ -1,0 +1,9 @@
+  # terraform_data.dome[0] will be created
+  + resource "terraform_data" "dome" {
+      + id = (known after apply)
+    }
+
+Plan: 1 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + dome_id = (known after apply)

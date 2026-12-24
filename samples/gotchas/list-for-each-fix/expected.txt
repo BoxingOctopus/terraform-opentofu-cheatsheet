@@ -1,0 +1,11 @@
+  # terraform_data.crew["ada"] will be created
+  + resource "terraform_data" "crew" {
+      + id = (known after apply)
+    }
+
+  # terraform_data.crew["lin"] will be created
+  + resource "terraform_data" "crew" {
+      + id = (known after apply)
+    }
+
+Plan: 2 to add, 0 to change, 0 to destroy.

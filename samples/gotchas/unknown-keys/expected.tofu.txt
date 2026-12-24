@@ -1,0 +1,18 @@
+Error: Invalid for_each argument
+
+  on main.tf line 6, in resource "terraform_data" "wheel":
+   6:   for_each = toset([random_pet.rover.id])
+    ├────────────────
+    │ random_pet.rover.id is a string, known only after apply
+
+The "for_each" set includes values derived from resource attributes that
+cannot be determined until apply, and so Terraform cannot determine the full
+set of keys that will identify the instances of this resource.
+
+When working with unknown values in for_each, it's better to use a map value
+where the keys are defined statically in your configuration and where only
+the values contain apply-time results.
+
+Alternatively, you could use the planning option
+-exclude=terraform_data.wheel to first apply without this object, and then
+apply normally to converge.

@@ -1,0 +1,9 @@
+jsonencode({ a = [1, true, null] })
+jsondecode("{\"a\": 1}").a
+yamldecode("a: [1, 2]").a
+base64encode("mars")
+base64decode("bWFycw==")
+urlencode("red planet")
+csvdecode("id,name\n1,ada")
+md5("mars")
+sha256("mars")

@@ -1,0 +1,6 @@
+tests/mock.tftest.hcl... in progress
+  run "exposes_the_arn"... pass
+tests/mock.tftest.hcl... tearing down
+tests/mock.tftest.hcl... pass
+
+Success! 1 passed, 0 failed.

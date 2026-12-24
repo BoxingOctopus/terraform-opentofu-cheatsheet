@@ -1,0 +1,4 @@
+listen ${port};
+%{ for host in hosts ~}
+server_name ${host};
+%{ endfor ~}

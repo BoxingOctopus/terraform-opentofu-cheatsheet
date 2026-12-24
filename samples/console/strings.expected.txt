@@ -1,0 +1,26 @@
+"${upper("mars")}-${1 + 1}"
+"MARS-2"
+format("%s-%03d", "rover", 7)
+"rover-007"
+join(", ", local.crew)
+"ada, lin, sam"
+split(",", "red,blue")
+tolist(["red", "blue"])
+replace("a-b-c", "-", "_")
+"a_b_c"
+replace("rover42", "/[0-9]+/", "#")
+"rover#"
+regex("v(\\d+)\\.(\\d+)", "v1.17")
+["1", "17"]
+trimspace("  dust  ")
+"dust"
+trimprefix("aws_vpc", "aws_")
+"vpc"
+substr("olympus", 0, 3)
+"oly"
+startswith("mars-1", "mars")
+true
+strcontains("mars-1", "-")
+true
+title("red planet")
+"Red Planet"

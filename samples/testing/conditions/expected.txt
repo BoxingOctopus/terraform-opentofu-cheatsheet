@@ -1,0 +1,8 @@
+Error: Resource precondition failed
+
+  on main.tf line 10, in resource "terraform_data" "habitat":
+  10:       condition     = var.oxygen >= 19
+    ├────────────────
+    │ var.oxygen is 12
+
+12% oxygen. Bring a mask.

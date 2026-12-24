@@ -1,0 +1,13 @@
+  # terraform_data.config will be updated in-place
+  ~ resource "terraform_data" "config" {
+        id     = "1c9e4a70-5b1d-4f3e-8a26-d07f1b6c2e95"
+      ~ input  = "v1" -> "v2"
+      ~ output = "v1" -> (known after apply)
+    }
+
+  # terraform_data.server will be replaced due to changes in replace_triggered_by
+-/+ resource "terraform_data" "server" {
+      ~ id = "2c9e4a70-5b1d-4f3e-8a26-d07f1b6c2e95" -> (known after apply)
+    }
+
+Plan: 1 to add, 1 to change, 1 to destroy.

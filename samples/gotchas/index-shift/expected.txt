@@ -1,0 +1,20 @@
+  # terraform_data.bunk[0] must be replaced
+-/+ resource "terraform_data" "bunk" {
+      ~ id               = "1c9e4a70-5b1d-4f3e-8a26-d07f1b6c2e95" -> (known after apply)
+      ~ triggers_replace = "ada" -> "lin"
+    }
+
+  # terraform_data.bunk[1] must be replaced
+-/+ resource "terraform_data" "bunk" {
+      ~ id               = "2c9e4a70-5b1d-4f3e-8a26-d07f1b6c2e95" -> (known after apply)
+      ~ triggers_replace = "lin" -> "sam"
+    }
+
+  # terraform_data.bunk[2] will be destroyed
+  # (because index [2] is out of range for count)
+  - resource "terraform_data" "bunk" {
+      - id               = "3c9e4a70-5b1d-4f3e-8a26-d07f1b6c2e95" -> null
+      - triggers_replace = "sam" -> null
+    }
+
+Plan: 2 to add, 0 to change, 3 to destroy.
