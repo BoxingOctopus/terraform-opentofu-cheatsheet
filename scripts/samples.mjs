@@ -28,11 +28,12 @@ const requirements = (names) =>
 	`terraform {\n  required_providers {\n${names.map((n) => `    ${n} = { source = "hashicorp/${n}", version = "${VERSIONS[/** @type {keyof typeof VERSIONS} */ (n)]}" }`).join('\n')}\n  }\n}\n`;
 
 const tmp = mkdtempSync(join(tmpdir(), 'samples-'));
-const cache = process.env.TF_PLUGIN_CACHE_DIR ?? join(tmp, 'plugins');
-mkdirSync(cache, { recursive: true });
+const plugins = join(tmp, 'plugins');
+mkdirSync(plugins);
+/** @type {NodeJS.ProcessEnv} */
 const env = {
 	...process.env,
-	TF_PLUGIN_CACHE_DIR: cache,
+	TF_PLUGIN_CACHE_DIR: plugins,
 	TF_IN_AUTOMATION: '1',
 	CHECKPOINT_DISABLE: '1',
 	NO_COLOR: '1',
@@ -215,7 +216,8 @@ async function worker() {
 	}
 }
 
-// Fill the plugin cache first: Terraform's isn't safe to write from several processes.
+// Download the providers once. The plugin cache isn't safe to write from several processes, so
+// after this the samples only read it, as a provider mirror.
 await Promise.all(
 	TOOLS.map(async (tool) => {
 		const work = mkdtempSync(join(tmp, 'run-'));
@@ -224,6 +226,9 @@ await Promise.all(
 		if (!r.ok) throw new Error(`${tool} init failed. Are both tools on the PATH?\n${r.text}`);
 	})
 );
+delete env.TF_PLUGIN_CACHE_DIR;
+env.TF_CLI_CONFIG_FILE = join(tmp, 'mirror.tfrc');
+writeFileSync(env.TF_CLI_CONFIG_FILE, `provider_installation {\n  filesystem_mirror {\n    path = "${plugins}"\n  }\n}\n`);
 
 await Promise.all(Array.from({ length: Math.min(4, availableParallelism()) }, worker));
 rmSync(tmp, { recursive: true, force: true });

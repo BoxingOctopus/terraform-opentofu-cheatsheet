@@ -16,7 +16,7 @@ await page.waitForTimeout(3000);
 await page.addStyleTag({
 	content: `.site-header, .sticky-bar, .site-footer, .wrap:has(> main), .skip-link { display: none !important }
 	.hero { height: 630px } .hero .wrap { max-width: none; padding-inline: 64px }
-	.hero .text { padding-block: 56px 0; max-width: 900px } .hero h1 { font-size: 128px; line-height: .88 }
+	.hero .text { padding-block: 56px 0; max-width: 900px } .hero h1 { font-size: 122px; line-height: .98 }
 	.hero .eyebrow { display: none } .hero .lede { font-size: 30px }
 	.hero .scene { max-height: none; height: 370px }`
 });

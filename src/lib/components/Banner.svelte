@@ -14,7 +14,7 @@
 			<div class="eyebrow">{eyebrow}</div>
 			<h1>{title}</h1>
 			<p class="lede">{@render children()}</p>
-			{#if actions}<div class="mt-2 flex flex-wrap gap-2">{@render actions()}</div>{/if}
+			{#if actions}<div class="actions mt-2 flex flex-wrap gap-2">{@render actions()}</div>{/if}
 		</div>
 	</div>
 </header>
@@ -25,6 +25,7 @@
 	.tall .text { min-height: 420px; padding-block: 52px 84px; }
 	.eyebrow { font-weight: 500; font-size: 16px; }
 	.lede { font-size: 19px; line-height: 1.5; max-width: 50ch; }
+	@media (min-width: 1081px) { .actions { max-width: 500px; } }
 	.lede :global(code) { background: var(--hero-code); }
 	@media (max-width: 1080px) {
 		.text, .tall .text { min-height: 0; max-width: none; padding-block: 28px 200px; }

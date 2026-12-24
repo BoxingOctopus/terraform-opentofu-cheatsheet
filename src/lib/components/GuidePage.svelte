@@ -69,7 +69,7 @@
 	}
 
 	const count = (/** @type {Section[]} */ list) =>
-		list.flatMap((s) => s.blocks).reduce((n, b) => n + ('cards' in b ? b.cards.length : 'table' in b ? b.table.rows.length : 'console' in b ? values(b.console).length : 'pairs' in b ? b.pairs.length : 'diagrams' in b ? b.diagrams.length : 0), 0);
+		list.flatMap((s) => s.blocks).reduce((n, b) => n + ('cards' in b ? b.cards.length : 'table' in b ? b.table.rows.length : 'console' in b ? values(b.console).length : 'pairs' in b ? b.pairs.length : 'diagrams' in b ? b.diagrams.length : 1), 0);
 
 	let shown = $derived(
 		guide.sections

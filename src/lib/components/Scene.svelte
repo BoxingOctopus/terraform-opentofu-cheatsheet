@@ -100,7 +100,8 @@
 	.built .spin, .new .spin { transform-origin: 1451px 112px; animation: spin 9s linear infinite; }
 	@keyframes spin { to { rotate: 360deg; } }
 
-	.label { font: 600 14px var(--font-mono); font-stretch: 75%; fill: var(--hero-plan); }
+	.label { font: 600 14px var(--font-mono); font-stretch: 75%; fill: var(--hero-plan); paint-order: stroke; stroke: color-mix(in oklab, var(--low-wet) var(--p), var(--low-dry)); stroke-width: 7px; stroke-linejoin: round; }
+	.end { stroke: none; }
 	.mid { text-anchor: middle; }
 	.end { text-anchor: end; }
 	.pin { stroke: var(--hero-plan); stroke-width: 1.8; }
