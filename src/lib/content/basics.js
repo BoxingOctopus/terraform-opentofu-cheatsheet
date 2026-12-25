@@ -11,6 +11,26 @@ export const guide = {
 	filterHint: 'plan, provider, .tfvars…',
 	sections: [
 		{
+			id: 'what-and-why', nav: 'What & why', title: 'What are they, and why use them?',
+			blocks: [
+				{ about: {
+					what: 'Terraform and OpenTofu turn infrastructure into text files. You describe the servers, networks and databases you want, the tool shows what it would change, and then it makes the changes. OpenTofu is the open-source fork, started in 2023 when Terraform’s licence got stricter. They still share <a href="/differences">most of the language</a>.',
+					why: [
+						'<strong>You see it before it happens.</strong> The plan lists everything that would be added, changed or destroyed.',
+						'<strong>You can do it again.</strong> The same files build staging, production and the replacement for whatever just burned down.',
+						'<strong>Changes leave a trail.</strong> Infrastructure goes through pull requests, like the rest of your code.',
+						'<strong>One language, many clouds.</strong> AWS, Azure, Google Cloud, Cloudflare, GitHub and thousands of other services have providers.'
+					],
+					not: [
+						'<strong>You’re setting up what’s inside a server.</strong> Packages and config files are a job for Ansible, or for a container image.',
+						'<strong>It’s one small thing, once.</strong> Clicking through the console is quicker. Just don’t let it become twenty things.',
+						'<strong>Nobody will look after the state.</strong> It’s the tool’s memory and it can hold secrets, so it needs <a href="/state">a safe, shared home</a>.',
+						'<strong>You only deploy apps to a cluster.</strong> <a href="https://pods.cheatsheets.boxingoctopus.io">Kubernetes</a> manifests, or Helm, fit that better.'
+					]
+				} }
+			]
+		},
+		{
 			id: 'loop', nav: 'Everyday commands', title: 'Everyday commands',
 			blocks: [
 				{ diagrams: [CoreLoop], text: 'write init plan apply destroy state provider cloud loop' },
